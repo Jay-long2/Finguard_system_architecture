@@ -1,0 +1,6 @@
+{
+  "name": "Zetu",
+  "description": "Zetu FinGuard Workspace is a visual multi-agent architecture explorer, database schema reference index, and LangGraph event-loop simulation platform for processing double-entry financial ledgers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
